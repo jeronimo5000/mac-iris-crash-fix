@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "maciriscrashfix",
+  "version": "0.1.0",
+  "name": "Mac Iris Crash Fix (Experimental)",
+  "description": "Drain OpenGL work and deferred GPU tasks before Sodium renderer cleanup, on macOS only. Experimental mitigation for Iris issue #3529.",
+  "environment": "client",
+  "mixins": ["maciriscrashfix.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.4.x",
+    "java": ">=25",
+    "sodium": ">=0.9.4 <0.10.0",
+    "iris": ">=1.12.4 <1.13.0"
+  }
+}

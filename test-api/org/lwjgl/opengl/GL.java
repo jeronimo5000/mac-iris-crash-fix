@@ -1,0 +1,1 @@
+package org.lwjgl.opengl; public class GL { public static GLCapabilities caps = new GLCapabilities(); public static GLCapabilities getCapabilities() { if (caps == null) throw new IllegalStateException("No GL context"); return caps; } }

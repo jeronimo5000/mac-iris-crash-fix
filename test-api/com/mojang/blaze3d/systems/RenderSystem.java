@@ -1,0 +1,1 @@
+package com.mojang.blaze3d.systems; public class RenderSystem { public static boolean renderThread = true; public static boolean recurse = false; public static boolean isOnRenderThread() { return renderThread; } public static void executePendingTasks() { testapi.State.events.add("drain"); if (recurse) de.macirisfix.MacIrisCrashFix.beforeRendererDeletion(); } }
